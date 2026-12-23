@@ -350,6 +350,7 @@ h1, h2, h3 { color: var(--encre); margin: 0; }
 .recit { display: grid; gap: 16px; }
 @media (min-width: 900px) { .recit { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 72px; } .recit .titre-section, .recit .titre-sous-section { position: sticky; top: 104px; align-self: start; } }
 .recit__texte > p:not(.chapeau):not(.accroche) { max-width: 40em; }
+.recit__photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 .deux-choix { display: grid; gap: 32px; margin-top: 40px; }
 .deux-choix > div { border-top: 1px solid rgba(247, 244, 239, 0.3); padding-top: 4px; }
 .deux-choix .titre-mineur { margin-top: 16px; }

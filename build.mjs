@@ -224,7 +224,7 @@ pages.push({
   titre: `${site.nom} — Photographe portrait partout en France`,
   description: "Portraits, couples, familles, grossesse et événements partout en France. Des séances préparées avec vous, des tarifs clairs et une demande de réservation en quelques minutes.",
   corps: () => {
-    const selection = ["pull-raye-rouge", "femme-tresses", "lunettes-arbres", "deux-amis-rire", "femme-lunettes-pull-beige"];
+    const selection = ["pull-raye-rouge", "pull-blanc-allongee", "manteau-colline", "abribus-nuit", "boucles-profil"];
     const familles = [
       ["Portraits solo", "De 30 minutes à 2 heures, pour vous seul.", `à partir de ${euros(90)}`, "/seances/#solo"],
       ["Portrait professionnel", "LinkedIn, CV, site ou présentation.", euros(seance["portrait-pro"].prix), "/seances/#portrait-professionnel"],
@@ -491,7 +491,10 @@ pages.push({
 
 <section class="section section--blanc" id="mariage" aria-labelledby="mariage-titre">
   <div class="conteneur recit">
-    <h2 id="mariage-titre" class="titre-section">Votre mariage</h2>
+    <div>
+      <h2 id="mariage-titre" class="titre-section">Votre mariage</h2>
+      <figure class="recit__photo">${img("mariage-couple-dehors", { sizes: "(min-width: 900px) 35vw, 100vw" })}</figure>
+    </div>
     <div class="recit__texte">
       <p class="chapeau">Chaque mariage a son rythme : les préparatifs, la cérémonie, les proches qu'on ne voit pas assez, les instants qui passent trop vite.</p>
       <p>Nous commençons par en parler. Vous me racontez votre journée, les personnes qui comptent et les moments que vous tenez à garder. Ensemble, nous préparons le déroulement de la prise de vue, pour que je sois au bon endroit au bon moment, sans que vous ayez à y penser.</p>

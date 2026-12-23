@@ -2,6 +2,42 @@
   "_aide": "Liste des photos du site. 'cadrage' = point à garder visible quand la photo est recadrée (horizontal puis vertical, en %). 'portfolio' = true pour l'afficher dans la galerie, dans l'ordre de cette liste. 'categorie' sert aux filtres du portfolio (ils s'affichent dès que deux catégories ont au moins 3 photos). Après avoir ajouté ou remplacé une photo, lancer : python3 outils/preparer-photos.py 'serie' regroupe les photos d'une même séance : le site vérifie qu'elles ne se touchent pas dans la galerie. 'ordreMobile' : position sur téléphone et tablette (2 colonnes), pour garder la même règle sur petits écrans.",
   "photos": [
     {
+      "id": "mariage-bouquet-josias-divine",
+      "source": "mariage-bouquet-josias-divine.jpg",
+      "alt": "Mariée enlaçant son époux, bouquet blanc à la main, ruban « Josias & Divine, 18.12.2026 ».",
+      "cadrage": "50% 45%",
+      "categorie": "Mariages",
+      "portfolio": true,
+      "largeur": 1717,
+      "hauteur": 2576,
+      "tailles": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "serie": "mariage",
+      "ordreMobile": 1
+    },
+    {
+      "id": "abribus-nuit",
+      "source": "abribus-nuit.jpg",
+      "alt": "Homme en survêtement rouge debout sous un abribus éclairé, reflets sur le sol mouillé.",
+      "cadrage": "40% 45%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1536,
+      "hauteur": 1024,
+      "tailles": [
+        480,
+        800,
+        1200,
+        1536
+      ],
+      "serie": "abribus",
+      "ordreMobile": 3
+    },
+    {
       "id": "pull-raye-rouge",
       "source": "pull-raye-rouge.jpeg",
       "alt": "Jeune femme en pull rayé rouge et blanc, les mains jointes, regard calme tourné vers l'objectif.",
@@ -18,38 +54,72 @@
       "ordreMobile": 2
     },
     {
-      "id": "femme-tresses",
-      "source": "femme-tresses.png",
-      "alt": "Femme aux longues tresses, souriante, téléphone en main, devant un mur de tableaux colorés.",
-      "cadrage": "52% 24%",
+      "id": "manteau-colline",
+      "source": "manteau-colline.jpg",
+      "alt": "Femme en manteau noir et pantalon corail, un pied sur un muret, colline et basilique en arrière-plan.",
+      "cadrage": "50% 45%",
       "categorie": "Portraits",
       "portfolio": true,
-      "largeur": 1536,
-      "hauteur": 1024,
+      "largeur": 1080,
+      "hauteur": 1620,
+      "tailles": [
+        480,
+        800,
+        1080
+      ],
+      "serie": "manteau",
+      "ordreMobile": 4
+    },
+    {
+      "id": "velours-regard",
+      "source": "velours-regard.jpg",
+      "alt": "Femme à lunettes et veste en velours brun, menton posé sur la main, regard vers l'objectif.",
+      "cadrage": "45% 22%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1108,
+      "hauteur": 1697,
+      "tailles": [
+        480,
+        800,
+        1108
+      ],
+      "serie": "velours",
+      "ordreMobile": 5
+    },
+    {
+      "id": "pull-blanc-allongee",
+      "source": "pull-blanc-allongee.jpg",
+      "alt": "Femme en pull blanc allongée sur des draps clairs, la tête posée sur le bras.",
+      "cadrage": "25% 40%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1620,
+      "hauteur": 950,
       "tailles": [
         480,
         800,
         1200,
-        1536
+        1600
       ],
-      "ordreMobile": 1
+      "serie": "blanc",
+      "ordreMobile": 6
     },
     {
-      "id": "blazer-montre",
-      "source": "blazer-montre.png",
-      "alt": "Homme en veste à carreaux bleu marine et rouge, chemise rose, regarde sa montre.",
-      "cadrage": "43% 22%",
+      "id": "boucles-profil",
+      "source": "boucles-profil.jpg",
+      "alt": "Femme aux cheveux bouclés, visage de trois quarts tourné vers la lumière.",
+      "cadrage": "40% 28%",
       "categorie": "Portraits",
       "portfolio": true,
-      "largeur": 1028,
-      "hauteur": 1529,
+      "largeur": 1024,
+      "hauteur": 1536,
       "tailles": [
         480,
         800,
-        1028
+        1024
       ],
-      "serie": "blazer",
-      "ordreMobile": 4
+      "ordreMobile": 7
     },
     {
       "id": "homme-lunettes-pull-marron",
@@ -65,115 +135,166 @@
         800,
         1024
       ],
-      "ordreMobile": 3
+      "ordreMobile": 8
     },
     {
-      "id": "yeux-fermes",
-      "source": "yeux-fermes.png",
-      "alt": "Femme aux yeux fermés, visage tourné vers le soleil, robe en wax colorée et dentelle rouge.",
-      "cadrage": "45% 18%",
+      "id": "femme-tresses",
+      "source": "femme-tresses.png",
+      "alt": "Femme aux longues tresses, souriante, téléphone en main, devant un mur de tableaux colorés.",
+      "cadrage": "52% 24%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1536,
+      "hauteur": 1024,
+      "tailles": [
+        480,
+        800,
+        1200,
+        1536
+      ],
+      "ordreMobile": 9
+    },
+    {
+      "id": "mariage-mariee-vitre",
+      "source": "mariage-mariee-vitre.jpg",
+      "alt": "Mariée en tailleur blanc accoudée, encadrée par des lignes de lumière dorée.",
+      "cadrage": "42% 30%",
+      "categorie": "Mariages",
+      "portfolio": true,
+      "largeur": 1240,
+      "hauteur": 1717,
+      "tailles": [
+        480,
+        800,
+        1240
+      ],
+      "serie": "mariage",
+      "ordreMobile": 15
+    },
+    {
+      "id": "velours-yeux-clos",
+      "source": "velours-yeux-clos.jpg",
+      "alt": "Portrait serré d'une femme à lunettes bordeaux, yeux fermés.",
+      "cadrage": "48% 30%",
       "categorie": "Portraits",
       "portfolio": true,
       "largeur": 1170,
-      "hauteur": 1749,
+      "hauteur": 1743,
       "tailles": [
         480,
         800,
         1170
       ],
-      "ordreMobile": 5
+      "serie": "velours",
+      "ordreMobile": 18
     },
     {
-      "id": "ny-bras-croises",
-      "source": "ny-bras-croises.png",
-      "alt": "Homme en casquette et pull bleu, bras croisés, photographié en plongée sur des pavés.",
-      "cadrage": "46% 22%",
+      "id": "abribus-bonnet",
+      "source": "abribus-bonnet.jpg",
+      "alt": "Homme en survêtement rouge ajustant son bonnet sous un abribus, la nuit.",
+      "cadrage": "45% 50%",
       "categorie": "Portraits",
       "portfolio": true,
-      "largeur": 1024,
-      "hauteur": 1536,
+      "largeur": 810,
+      "hauteur": 835,
+      "tailles": [
+        480,
+        810
+      ],
+      "serie": "abribus",
+      "ordreMobile": 17
+    },
+    {
+      "id": "manteau-soleil",
+      "source": "manteau-soleil.jpg",
+      "alt": "Femme en long manteau se protégeant du soleil couchant avec la main.",
+      "cadrage": "35% 28%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1080,
+      "hauteur": 1620,
       "tailles": [
         480,
         800,
-        1024
+        1080
       ],
-      "serie": "ny",
-      "ordreMobile": 7
+      "serie": "manteau",
+      "ordreMobile": 21
     },
     {
-      "id": "deux-amis-rire",
-      "source": "deux-amis-rire.png",
-      "alt": "Deux amis qui rient côte à côte, l'un en pull rayé, l'autre en veste en daim.",
-      "cadrage": "45% 35%",
-      "categorie": "Entre amis",
+      "id": "tshirt-ocre",
+      "source": "tshirt-ocre.jpg",
+      "alt": "Homme souriant en t-shirt ocre, un verre à la main, devant des plantes.",
+      "cadrage": "45% 25%",
+      "categorie": "Portraits",
       "portfolio": true,
-      "largeur": 1600,
-      "hauteur": 1066,
+      "largeur": 1536,
+      "hauteur": 1024,
+      "tailles": [
+        480,
+        800,
+        1200,
+        1536
+      ],
+      "ordreMobile": 14
+    },
+    {
+      "id": "mariage-couple-lumieres",
+      "source": "mariage-couple-lumieres.jpg",
+      "alt": "Couple de mariés enlacés devant un rideau de lumières.",
+      "cadrage": "50% 22%",
+      "categorie": "Mariages",
+      "portfolio": true,
+      "largeur": 1717,
+      "hauteur": 2576,
       "tailles": [
         480,
         800,
         1200,
         1600
       ],
-      "ordreMobile": 6
+      "serie": "mariage",
+      "ordreMobile": 23
     },
     {
-      "id": "lunettes-arbres",
-      "source": "lunettes-arbres.png",
-      "alt": "Homme en sweat gris remontant ses lunettes de soleil du bout du doigt, arbres et eau en arrière-plan.",
-      "cadrage": "48% 22%",
+      "id": "velours-canape",
+      "source": "velours-canape.jpg",
+      "alt": "Femme à lunettes allongée sur un canapé vert, yeux fermés, cheveux déployés.",
+      "cadrage": "55% 22%",
       "categorie": "Portraits",
       "portfolio": true,
       "largeur": 1170,
-      "hauteur": 1746,
+      "hauteur": 1665,
       "tailles": [
         480,
         800,
         1170
       ],
-      "serie": "gris",
-      "ordreMobile": 8
+      "serie": "velours",
+      "ordreMobile": 29
     },
     {
-      "id": "escalier-foret",
-      "source": "escalier-foret.png",
-      "alt": "Femme de dos aux longues tresses, en robe noire, montant un escalier en forêt.",
-      "cadrage": "70% 50%",
+      "id": "abribus-regard",
+      "source": "abribus-regard.jpg",
+      "alt": "Homme en survêtement rouge assis sous un abribus éclairé, la nuit.",
+      "cadrage": "49% 45%",
       "categorie": "Portraits",
       "portfolio": true,
-      "largeur": 1082,
-      "hauteur": 1600,
+      "largeur": 800,
+      "hauteur": 910,
       "tailles": [
         480,
-        800,
-        1082
+        800
       ],
-      "serie": "foret",
-      "ordreMobile": 9
+      "serie": "abribus",
+      "ordreMobile": 12
     },
     {
-      "id": "polo-debout",
-      "source": "polo-debout.png",
-      "alt": "Homme en polo rose dans la rue, regarde son téléphone, une pochette sous le bras.",
-      "cadrage": "45% 20%",
+      "id": "pull-blanc-fauteuil",
+      "source": "pull-blanc-fauteuil.jpg",
+      "alt": "Femme en pull blanc assise dans un fauteuil, une main derrière la nuque.",
+      "cadrage": "60% 20%",
       "categorie": "Portraits",
-      "portfolio": true,
-      "largeur": 1170,
-      "hauteur": 1714,
-      "tailles": [
-        480,
-        800,
-        1170
-      ],
-      "serie": "polo",
-      "ordreMobile": 10
-    },
-    {
-      "id": "ruelle-fanions",
-      "source": "ruelle-fanions.jpg",
-      "alt": "Ruelle étroite décorée de fanions colorés, entre façades anciennes et plantes aux balcons.",
-      "cadrage": "50% 55%",
-      "categorie": "Ambiances",
       "portfolio": true,
       "largeur": 1024,
       "hauteur": 1536,
@@ -182,14 +303,14 @@
         800,
         1024
       ],
-      "serie": "rues",
-      "ordreMobile": 12
+      "serie": "blanc",
+      "ordreMobile": 13
     },
     {
-      "id": "casquette-geste",
-      "source": "casquette-geste-hd.png",
-      "alt": "Homme en casquette et pull bleu, les deux mains tendues dans un geste théâtral.",
-      "cadrage": "50% 26%",
+      "id": "ny-plongee",
+      "source": "ny-plongee.png",
+      "alt": "Portrait en plongée d'un homme en casquette, regard levé vers l'objectif, sur fond de pavés.",
+      "cadrage": "46% 40%",
       "categorie": "Portraits",
       "portfolio": true,
       "largeur": 1024,
@@ -200,7 +321,7 @@
         1024
       ],
       "serie": "ny",
-      "ordreMobile": 11
+      "ordreMobile": 25
     },
     {
       "id": "blazer-tram",
@@ -217,7 +338,348 @@
         1024
       ],
       "serie": "blazer",
-      "ordreMobile": 15
+      "ordreMobile": 33
+    },
+    {
+      "id": "mariage-amies",
+      "source": "mariage-amies.jpg",
+      "alt": "La mariée montre son alliance, entourée de cinq amies qui la pointent du doigt en riant.",
+      "cadrage": "46% 35%",
+      "categorie": "Mariages",
+      "portfolio": true,
+      "largeur": 2000,
+      "hauteur": 1333,
+      "tailles": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "serie": "mariage",
+      "ordreMobile": 19
+    },
+    {
+      "id": "casque-plan-eau",
+      "source": "casque-plan-eau.png",
+      "alt": "Homme en lunettes de soleil ajustant son casque audio, devant un plan d'eau.",
+      "cadrage": "45% 30%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1170,
+      "hauteur": 1539,
+      "tailles": [
+        480,
+        800,
+        1170
+      ],
+      "serie": "gris",
+      "ordreMobile": 26
+    },
+    {
+      "id": "chemise-blanche",
+      "source": "chemise-blanche.jpg",
+      "alt": "Homme à lunettes en chemise blanche, attentif, assis à une table de travail.",
+      "cadrage": "50% 35%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1080,
+      "hauteur": 1512,
+      "tailles": [
+        480,
+        800,
+        1080
+      ],
+      "ordreMobile": 10
+    },
+    {
+      "id": "casquette-geste",
+      "source": "casquette-geste-hd.png",
+      "alt": "Homme en casquette et pull bleu, les deux mains tendues dans un geste théâtral.",
+      "cadrage": "50% 26%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1024,
+      "hauteur": 1536,
+      "tailles": [
+        480,
+        800,
+        1024
+      ],
+      "serie": "ny",
+      "ordreMobile": 34
+    },
+    {
+      "id": "blazer-montre",
+      "source": "blazer-montre.png",
+      "alt": "Homme en veste à carreaux bleu marine et rouge, chemise rose, regarde sa montre.",
+      "cadrage": "43% 22%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1028,
+      "hauteur": 1529,
+      "tailles": [
+        480,
+        800,
+        1028
+      ],
+      "serie": "blazer",
+      "ordreMobile": 41
+    },
+    {
+      "id": "mariage-couple-dehors",
+      "source": "mariage-couple-dehors.jpg",
+      "alt": "Couple de mariés souriants, elle en tailleur et chapeau blancs, lui en costume beige rayé.",
+      "cadrage": "50% 25%",
+      "categorie": "Mariages",
+      "portfolio": true,
+      "largeur": 1717,
+      "hauteur": 2576,
+      "tailles": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "serie": "mariage",
+      "ordreMobile": 11
+    },
+    {
+      "id": "deux-amis-rire",
+      "source": "deux-amis-rire.png",
+      "alt": "Deux amis qui rient côte à côte, l'un en pull rayé, l'autre en veste en daim.",
+      "cadrage": "45% 35%",
+      "categorie": "Entre amis",
+      "portfolio": true,
+      "largeur": 1600,
+      "hauteur": 1066,
+      "tailles": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "ordreMobile": 20
+    },
+    {
+      "id": "lunettes-ciel-bleu",
+      "source": "lunettes-ciel-bleu.png",
+      "alt": "Homme souriant en lunettes de soleil, la main sur la monture, devant un ciel bleu.",
+      "cadrage": "45% 32%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1170,
+      "hauteur": 1143,
+      "tailles": [
+        480,
+        800,
+        1170
+      ],
+      "serie": "gris",
+      "ordreMobile": 22
+    },
+    {
+      "id": "casquette-pull-canard",
+      "source": "casquette-pull-canard.jpeg",
+      "alt": "Homme en pull bleu canard, tête baissée, une main posée sur sa casquette noire.",
+      "cadrage": "55% 25%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1108,
+      "hauteur": 1600,
+      "tailles": [
+        480,
+        800,
+        1108
+      ],
+      "serie": "ny",
+      "ordreMobile": 40
+    },
+    {
+      "id": "femme-lunettes-pull-beige",
+      "source": "femme-lunettes-pull-beige.png",
+      "alt": "Femme aux lunettes et pull beige, moue espiègle, une main levée vers l'objectif.",
+      "cadrage": "58% 24%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1024,
+      "hauteur": 1536,
+      "tailles": [
+        480,
+        800,
+        1024
+      ],
+      "ordreMobile": 35
+    },
+    {
+      "id": "escalier-foret",
+      "source": "escalier-foret.png",
+      "alt": "Femme de dos aux longues tresses, en robe noire, montant un escalier en forêt.",
+      "cadrage": "70% 50%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1082,
+      "hauteur": 1600,
+      "tailles": [
+        480,
+        800,
+        1082
+      ],
+      "serie": "foret",
+      "ordreMobile": 37
+    },
+    {
+      "id": "mariage-complicite",
+      "source": "mariage-complicite.jpg",
+      "alt": "La mariée et une amie enlacées, éclatant de rire sur une place.",
+      "cadrage": "48% 40%",
+      "categorie": "Mariages",
+      "portfolio": true,
+      "largeur": 2000,
+      "hauteur": 1333,
+      "tailles": [
+        480,
+        800,
+        1200,
+        1600
+      ],
+      "serie": "mariage",
+      "ordreMobile": 27
+    },
+    {
+      "id": "lunettes-arbres",
+      "source": "lunettes-arbres.png",
+      "alt": "Homme en sweat gris remontant ses lunettes de soleil du bout du doigt, arbres et eau en arrière-plan.",
+      "cadrage": "48% 22%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1170,
+      "hauteur": 1746,
+      "tailles": [
+        480,
+        800,
+        1170
+      ],
+      "serie": "gris",
+      "ordreMobile": 38
+    },
+    {
+      "id": "polo-debout",
+      "source": "polo-debout.png",
+      "alt": "Homme en polo rose dans la rue, regarde son téléphone, une pochette sous le bras.",
+      "cadrage": "45% 20%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1170,
+      "hauteur": 1714,
+      "tailles": [
+        480,
+        800,
+        1170
+      ],
+      "serie": "polo",
+      "ordreMobile": 36
+    },
+    {
+      "id": "ny-bras-croises",
+      "source": "ny-bras-croises.png",
+      "alt": "Homme en casquette et pull bleu, bras croisés, photographié en plongée sur des pavés.",
+      "cadrage": "46% 22%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1024,
+      "hauteur": 1536,
+      "tailles": [
+        480,
+        800,
+        1024
+      ],
+      "serie": "ny",
+      "ordreMobile": 16
+    },
+    {
+      "id": "assise-barriere",
+      "source": "assise-barriere.png",
+      "alt": "Femme souriante aux longues tresses, assise sur une barrière en bois dans un parc.",
+      "cadrage": "57% 28%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1076,
+      "hauteur": 1600,
+      "tailles": [
+        480,
+        800,
+        1076
+      ],
+      "serie": "foret",
+      "ordreMobile": 28
+    },
+    {
+      "id": "ruelle-fanions",
+      "source": "ruelle-fanions.jpg",
+      "alt": "Ruelle étroite décorée de fanions colorés, entre façades anciennes et plantes aux balcons.",
+      "cadrage": "50% 55%",
+      "categorie": "Ambiances",
+      "portfolio": true,
+      "largeur": 1024,
+      "hauteur": 1536,
+      "tailles": [
+        480,
+        800,
+        1024
+      ],
+      "serie": "rues",
+      "ordreMobile": 24
+    },
+    {
+      "id": "yeux-fermes",
+      "source": "yeux-fermes.png",
+      "alt": "Femme aux yeux fermés, visage tourné vers le soleil, robe en wax colorée et dentelle rouge.",
+      "cadrage": "45% 18%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1170,
+      "hauteur": 1749,
+      "tailles": [
+        480,
+        800,
+        1170
+      ],
+      "ordreMobile": 39
+    },
+    {
+      "id": "terrasse-eclat-de-rire",
+      "source": "terrasse-eclat-de-rire.png",
+      "alt": "Homme en éclat de rire à une terrasse, casque blanc autour du cou, un verre à la main.",
+      "cadrage": "46% 32%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1170,
+      "hauteur": 765,
+      "tailles": [
+        480,
+        800,
+        1170
+      ],
+      "serie": "gris",
+      "ordreMobile": 42,
+      "simpleSurTablette": true
+    },
+    {
+      "id": "ny-salut",
+      "source": "ny-salut.png",
+      "alt": "Homme en casquette et pull bleu, en plongée, fait un signe de la main.",
+      "cadrage": "57% 20%",
+      "categorie": "Portraits",
+      "portfolio": true,
+      "largeur": 1024,
+      "hauteur": 1536,
+      "tailles": [
+        480,
+        800,
+        1024
+      ],
+      "serie": "ny",
+      "ordreMobile": 30
     },
     {
       "id": "polo-assis",
@@ -235,109 +697,7 @@
         1536
       ],
       "serie": "polo",
-      "ordreMobile": 13
-    },
-    {
-      "id": "lunettes-ciel-bleu",
-      "source": "lunettes-ciel-bleu.png",
-      "alt": "Homme souriant en lunettes de soleil, la main sur la monture, devant un ciel bleu.",
-      "cadrage": "45% 32%",
-      "categorie": "Portraits",
-      "portfolio": true,
-      "largeur": 1170,
-      "hauteur": 1143,
-      "tailles": [
-        480,
-        800,
-        1170
-      ],
-      "serie": "gris",
-      "ordreMobile": 14
-    },
-    {
-      "id": "assise-barriere",
-      "source": "assise-barriere.png",
-      "alt": "Femme souriante aux longues tresses, assise sur une barrière en bois dans un parc.",
-      "cadrage": "57% 28%",
-      "categorie": "Portraits",
-      "portfolio": true,
-      "largeur": 1076,
-      "hauteur": 1600,
-      "tailles": [
-        480,
-        800,
-        1076
-      ],
-      "serie": "foret",
-      "ordreMobile": 17
-    },
-    {
-      "id": "ny-plongee",
-      "source": "ny-plongee.png",
-      "alt": "Portrait en plongée d'un homme en casquette, regard levé vers l'objectif, sur fond de pavés.",
-      "cadrage": "46% 40%",
-      "categorie": "Portraits",
-      "portfolio": true,
-      "largeur": 1024,
-      "hauteur": 1536,
-      "tailles": [
-        480,
-        800,
-        1024
-      ],
-      "serie": "ny",
-      "ordreMobile": 16
-    },
-    {
-      "id": "femme-lunettes-pull-beige",
-      "source": "femme-lunettes-pull-beige.png",
-      "alt": "Femme aux lunettes et pull beige, moue espiègle, une main levée vers l'objectif.",
-      "cadrage": "58% 24%",
-      "categorie": "Portraits",
-      "portfolio": true,
-      "largeur": 1024,
-      "hauteur": 1536,
-      "tailles": [
-        480,
-        800,
-        1024
-      ],
-      "ordreMobile": 18
-    },
-    {
-      "id": "terrasse-eclat-de-rire",
-      "source": "terrasse-eclat-de-rire.png",
-      "alt": "Homme en éclat de rire à une terrasse, casque blanc autour du cou, un verre à la main.",
-      "cadrage": "46% 32%",
-      "categorie": "Portraits",
-      "portfolio": true,
-      "largeur": 1170,
-      "hauteur": 765,
-      "tailles": [
-        480,
-        800,
-        1170
-      ],
-      "serie": "gris",
-      "ordreMobile": 19,
-      "simpleSurTablette": true
-    },
-    {
-      "id": "casquette-pull-canard",
-      "source": "casquette-pull-canard.jpeg",
-      "alt": "Homme en pull bleu canard, tête baissée, une main posée sur sa casquette noire.",
-      "cadrage": "55% 25%",
-      "categorie": "Portraits",
-      "portfolio": true,
-      "largeur": 1108,
-      "hauteur": 1600,
-      "tailles": [
-        480,
-        800,
-        1108
-      ],
-      "serie": "ny",
-      "ordreMobile": 20
+      "ordreMobile": 32
     },
     {
       "id": "rue-barcelone",
@@ -354,41 +714,7 @@
         1080
       ],
       "serie": "rues",
-      "ordreMobile": 21
-    },
-    {
-      "id": "ny-salut",
-      "source": "ny-salut.png",
-      "alt": "Homme en casquette et pull bleu, en plongée, fait un signe de la main.",
-      "cadrage": "57% 20%",
-      "categorie": "Portraits",
-      "portfolio": true,
-      "largeur": 1024,
-      "hauteur": 1536,
-      "tailles": [
-        480,
-        800,
-        1024
-      ],
-      "serie": "ny",
-      "ordreMobile": 23
-    },
-    {
-      "id": "casque-plan-eau",
-      "source": "casque-plan-eau.png",
-      "alt": "Homme en lunettes de soleil ajustant son casque audio, devant un plan d'eau.",
-      "cadrage": "45% 30%",
-      "categorie": "Portraits",
-      "portfolio": true,
-      "largeur": 1170,
-      "hauteur": 1539,
-      "tailles": [
-        480,
-        800,
-        1170
-      ],
-      "serie": "gris",
-      "ordreMobile": 22
+      "ordreMobile": 31
     },
     {
       "id": "femme-mur-vert",

@@ -75,7 +75,7 @@ function page({ chemin, id, titre, description, corps, scripts = [] }) {
         logo: site.adresseSite.replace(/\/$/, "") + "/assets/img/logo-384.png",
         telephone: "+33614469188",
         email: site.contact.email,
-        areaServed: ["Paris", "Île-de-France"],
+        areaServed: { "@type": "Country", name: "France" },
         founder: { "@type": "Person", name: site.photographe.prenomNom },
         sameAs: site.reseaux.map((r) => r.url),
       })}</script>`
@@ -133,7 +133,7 @@ ${contenu}
   <div class="pied__in">
     <div class="pied__marque">
       <img src="${prefixe}assets/img/logo-192.png" width="88" height="88" alt="Logo ${esc(site.nom)}" loading="lazy">
-      <p><strong>${esc(site.nom)}</strong><br>Photographie à ${esc(site.zone)}</p>
+      <p><strong>${esc(site.nom)}</strong><br>Photographie ${esc(site.zone)}</p>
     </div>
     <div>
       <h2 class="pied__titre">Contact</h2>
@@ -221,8 +221,8 @@ const pages = [];
 // Accueil
 pages.push({
   chemin: "/", id: "accueil",
-  titre: `${site.nom} — Photographe portrait à Paris et en Île-de-France`,
-  description: "Portraits, couples, familles, grossesse et événements à Paris et en Île-de-France. Des séances préparées avec vous, des tarifs clairs et une demande de réservation en quelques minutes.",
+  titre: `${site.nom} — Photographe portrait partout en France`,
+  description: "Portraits, couples, familles, grossesse et événements partout en France. Des séances préparées avec vous, des tarifs clairs et une demande de réservation en quelques minutes.",
   corps: () => {
     const selection = ["pull-raye-rouge", "femme-tresses", "lunettes-arbres", "deux-amis-rire", "femme-lunettes-pull-beige"];
     const familles = [
@@ -335,7 +335,7 @@ ${invitationFinale()}`;
 pages.push({
   chemin: "/portfolio/", id: "portfolio",
   titre: "Portfolio",
-  description: `Une sélection de portraits réalisés par ${site.nom} à Paris et en Île-de-France : expressions naturelles, lumière soignée, personnes réelles.`,
+  description: `Une sélection de portraits réalisés par ${site.nom}, photographe disponible partout en France : expressions naturelles, lumière soignée, personnes réelles.`,
   scripts: ["portfolio.js"],
   corps: () => {
     const liste = Object.values(photos).filter((p) => p.portfolio);
@@ -482,7 +482,7 @@ ${site.cartesCadeaux.publie ? `<section class="section section--blanc" id="carte
 pages.push({
   chemin: "/mariages-evenements/", id: "mariages",
   titre: "Mariages & événements privés",
-  description: "Mariages, séance d'engagement, anniversaires, fiançailles et réceptions privées à Paris et en Île-de-France : une couverture préparée avec vous, sur devis.",
+  description: "Mariages, séance d'engagement, anniversaires, fiançailles et réceptions privées partout en France : une couverture préparée avec vous, sur devis.",
   corps: () => `
 <section class="intro conteneur">
   <h1 class="titre-page">Mariages &amp; événements</h1>
@@ -568,7 +568,7 @@ pages.push({
 pages.push({
   chemin: "/a-propos/", id: "apropos",
   titre: "À propos",
-  description: `${site.photographe.prenomNom}, photographe et créateur d'${site.nom} : une photographie authentique, à l'écoute, attentive aux détails, à Paris et en Île-de-France.`,
+  description: `${site.photographe.prenomNom}, photographe et créateur d'${site.nom} : une photographie authentique, à l'écoute, attentive aux détails, partout en France.`,
   corps: () => `
 <section class="conteneur apropos">
   <div class="apropos__texte">
@@ -608,7 +608,7 @@ ${invitationFinale()}`,
 pages.push({
   chemin: "/contact/", id: "contact",
   titre: "Contact",
-  description: `Contacter ${site.nom} : WhatsApp, téléphone ${site.contact.telephoneAffiche}, e-mail ou formulaire de demande. Photographe à Paris et en Île-de-France.`,
+  description: `Contacter ${site.nom} : WhatsApp, téléphone ${site.contact.telephoneAffiche}, e-mail ou formulaire de demande. Photographe partout en France.`,
   corps: () => `
 <section class="intro conteneur">
   <h1 class="titre-page">Contact</h1>
@@ -641,7 +641,7 @@ pages.push({
     </li>
     ${site.reseaux.map((r) => `<li><h2 class="titre-mineur">${esc(r.nom)}</h2><p><a class="contact__gros" href="${r.url}" target="_blank" rel="noopener">${esc(r.compte)}</a></p></li>`).join("")}
   </ul>
-  <p class="note">Les séances ont lieu à ${esc(site.zone)}, en extérieur ou à domicile. Une demande envoyée n'est pas une réservation : la date est confirmée après notre échange.</p>
+  <p class="note">Les séances ont lieu ${esc(site.zone)}, en extérieur ou à domicile, et hors de France avec frais de déplacement à votre charge. Une demande envoyée n'est pas une réservation : la date est confirmée après notre échange.</p>
 </section>`,
 });
 
@@ -721,7 +721,7 @@ pages.push({
       </div>
       <div class="champ" data-si="seance portrait equipe mariage evenement autre">
         <label for="lieu">Ville ou lieu envisagé <span class="facultatif" data-si="autre">(facultatif)</span></label>
-        <input type="text" id="lieu" name="lieu" autocomplete="address-level2" maxlength="120" placeholder="Par exemple : Paris 11e, Vincennes, à domicile…">
+        <input type="text" id="lieu" name="lieu" autocomplete="address-level2" maxlength="120" placeholder="Par exemple : Paris, Lyon, Bordeaux, à domicile…">
       </div>
       <div class="champ" data-si="seance equipe evenement mariage">
         <label for="personnes"><span data-si="seance">Nombre de personnes</span><span data-si="equipe">Nombre de collaborateurs</span><span data-si="evenement mariage">Nombre approximatif d'invités</span> <span class="facultatif" data-si="mariage">(facultatif)</span></label>
@@ -772,7 +772,7 @@ pages.push({
       <section class="recap" aria-labelledby="recap-titre">
         <h2 id="recap-titre" class="titre-mineur">Récapitulatif de votre demande</h2>
         <dl class="recap__liste"></dl>
-        <p class="recap__note">Les éventuelles options, un déplacement hors Île-de-France ou une location de studio restent à préciser ensemble. Cette demande n'est pas une réservation confirmée : la date est une préférence.</p>
+        <p class="recap__note">Les éventuelles options, les frais de déplacement ou une location de studio restent à préciser ensemble. Cette demande n'est pas une réservation confirmée : la date est une préférence.</p>
       </section>
       ${APERCU ? `<p class="alerte alerte--info">Version d'aperçu : l'envoi par e-mail n'est pas encore actif ici. Pour une vraie demande, utilisez WhatsApp ci-dessous.</p>` : ""}
       <p class="champ__aide">Vos informations servent uniquement à répondre à votre demande. <a href="${lien("/confidentialite/")}">Confidentialité</a></p>

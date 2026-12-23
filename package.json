@@ -2,7 +2,7 @@
   "name": "authentic-code",
   "private": true,
   "type": "module",
-  "description": "Site de photographie Authentic Code — Paris et Île-de-France",
+  "description": "Site de photographie Authentic Code — partout en France",
   "scripts": {
     "build": "node build.mjs",
     "apercu": "node build.mjs --apercu",

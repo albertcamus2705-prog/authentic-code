@@ -2,7 +2,7 @@
   "_aide": "Coordonnées et réglages généraux. Modifier une valeur ici la met à jour sur tout le site au prochain déploiement.",
   "nom": "Authentic Code",
   "adresseSite": "https://authentic-code.pages.dev",
-  "zone": "Paris et Île-de-France",
+  "zone": "partout en France",
   "photographe": {
     "prenomNom": "Albert Camus",
     "role": "Photographe et créateur d'Authentic Code",
@@ -30,7 +30,7 @@
   "accueil": {
     "photo": "homme-lunettes-pull-marron",
     "titre": "Vos instants. Votre histoire. Des images qui vous ressemblent.",
-    "sousTitre": "Portraits, couples, familles et événements à Paris et en Île-de-France. Des séances préparées avec vous, pour des images naturelles et soignées."
+    "sousTitre": "Portraits, couples, familles et événements partout en France. Des séances préparées avec vous, pour des images naturelles et soignées."
   },
   "portraitPro": {
     "photo": "femme-mur-vert"

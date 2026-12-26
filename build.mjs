@@ -255,6 +255,25 @@ pages.push({
   </div>
 </section>
 
+<section class="bande-noire film" id="video" aria-labelledby="film-titre">
+  <style>
+    .film__grille { display: grid; gap: 40px; align-items: center; }
+    .film__video { display: block; width: 100%; max-width: 380px; aspect-ratio: 9 / 16; margin-inline: auto; background: #000; object-fit: cover; }
+    .film .actions { margin-top: 28px; }
+    @media (min-width: 900px) { .film__grille { grid-template-columns: 1fr 1fr; gap: 72px; } }
+  </style>
+  <div class="conteneur film__grille">
+    <div>
+      <h2 id="film-titre" class="titre-section">Capturer l’instant. Sublimer l’émotion.</h2>
+      <p class="chapeau">Photographie, vidéographie et prises de vue aériennes : découvrez Authentic Code en images.</p>
+      <div class="actions">${bouton("Contactez-moi", "/contact/")}</div>
+    </div>
+    <video class="film__video" controls playsinline preload="none" poster="${lien("/assets/video/teaser.jpg")}" width="720" height="1280" aria-label="Vidéo de présentation d’Authentic Code, 57 secondes, avec musique">
+      <source src="${lien("/assets/video/teaser.mp4")}" type="video/mp4">
+    </video>
+  </div>
+</section>
+
 <section class="section section--blanc" aria-labelledby="prestations-titre">
   <div class="conteneur">
     <h2 id="prestations-titre" class="titre-section">Quelle séance pour vous ?</h2>

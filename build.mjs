@@ -258,7 +258,7 @@ pages.push({
 <section class="bande-noire film" id="video" aria-labelledby="film-titre">
   <style>
     .film__grille { display: grid; gap: 40px; align-items: center; }
-    .film__video { display: block; width: 100%; max-width: 380px; aspect-ratio: 9 / 16; margin-inline: auto; background: #000; object-fit: cover; }
+    .film__video { display: block; width: 100%; max-width: 380px; height: auto; aspect-ratio: 9 / 16; margin-inline: auto; background: #000; object-fit: cover; }
     .film .actions { margin-top: 28px; }
     @media (min-width: 900px) { .film__grille { grid-template-columns: 1fr 1fr; gap: 72px; } }
   </style>
